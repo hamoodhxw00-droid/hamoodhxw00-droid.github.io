@@ -6,8 +6,8 @@
 
 عدّل `site/index.html` لإضافة نبذة عنك ومشاريعك وروابط التواصل. كل تغيير على فرع `main` يبدأ النشر تلقائيًا عبر GitHub Actions.
 
-## رابط الموقع
+## النطاق
 
-بعد نجاح أول عملية نشر: <https://hamoodhxw00-droid.github.io/>
+اسم النطاق المخصص هو `redo.shot.com`. لإتمام الربط، أضف سجل `CNAME` للاسم `redo` يوجّه إلى `hamoodhxw00-droid.github.io` في إعدادات DNS لدى مزود `shot.com`. قد يستغرق انتشار DNS بعض الوقت.
 
-لتوصيل نطاق خاص تملكه، أضفه من **Settings → Pages → Custom domain** ثم أضف سجلات DNS التي يطلبها GitHub لدى مزود النطاق. GitHub لا يبيع أو ينشئ أسماء نطاقات مخصصة.
+بعد إعداد DNS ونجاح النشر، افتح <https://redo.shot.com/>.
